@@ -1,4 +1,4 @@
-The JSON snapshot file contains minimal information for rebuilding the cache at a certain time point, however does not contains any information about the history stack.
+The JSON snapshot file contains minimal information for rebuilding the cache at a certain time point, and does not contain any information about the history stack.
 
 Format of the JSON snapshot file (.json) is as follows:
 
