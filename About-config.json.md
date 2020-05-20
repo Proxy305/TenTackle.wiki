@@ -30,4 +30,5 @@ Reference:
     * `weight`: string, font weight, either `bold` or `regular`
     * `size`: integer, font size in `pt`
 * Regression: parameters for modulus calculation by linear regression.
-    * `start`: float, a strain value, the data point at which will be used as starting point of the interval to be processed by linear regression. 
+    * `start`: float, a strain value in a.u.. Data point with the same stress will be used as starting point of the interval to be processed by linear regression.
+    * `end`: float, a strain value in a.u.. Data point with the same stress will be used as ending point of the interval to be processed by linear regression. For example, when start is set to `0.001` and `0.01`, data points between strain interval [0.001 (0.1%), 0.001 (1%)] will be processed by linear regression, the slope will be the Young's modulus, and the intercept will be dropped.
