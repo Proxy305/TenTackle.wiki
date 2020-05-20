@@ -1,6 +1,6 @@
 When TenTackle startups, it looks for a `config.json` in the same directory as the `main.py` to set up some basic parameters which are not changed during runtime. If the `config.json` is not found, TenTackle fallbacks to use embedded parameters in the code.
 
-The format of `config.json` is at follows:
+The format of `config.json` is as follows:
 
     {
         "axis":{
@@ -23,9 +23,9 @@ The format of `config.json` is at follows:
 Reference:
 * Axis: Settings for the X and Y axis in the stress-strain plot.
     * `y_unit`: string, the unit of Y axis
-    * `y_scaling`: float, coefficient of scaling of Y axis, can be calculated by 1 U/1 MPa, in which U is the unit to be used. For example, if the unit of Y axis is `kPa`, then the X scaling should be `0.001`, which means that the X value will be scaled up for 1000 times.
+    * `y_scaling`: float, coefficient of scaling of Y axis, can be calculated by 1 U/1 MPa, in which U is the unit to be used. For example, if the unit of Y axis is `kPa`, then the X scaling should be `0.001`, which means the X value will be scaled up for 1000 times.
     * `x_unit`: string, the unit of X axis
-    * `x_scaling`: the coefficnent of scaling of X axis, can be calculated by 1 U/1 a.u., in which U is the unit to be used. For example, if the unit of X axis is `%`, then the X scaling should be `0.001`, which means that the X value will be scaled up for 1000 times.
+    * `x_scaling`: the coefficnent of scaling of X axis, can be calculated by 1 U/1 a.u., in which U is the unit to be used. For example, if the unit of X axis is `%`, then the X scaling should be `0.001`, which means the X value will be scaled up for 1000 times.
 * Font: Setting for fonts used in the stress-strain plot (CLI mode only)
     * `weight`: string, font weight, either `bold` or `regular`
     * `size`: integer, font size in `pt`
