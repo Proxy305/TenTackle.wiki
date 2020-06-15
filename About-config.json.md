@@ -25,7 +25,7 @@ Reference:
     * `y_unit`: *string*, the unit of Y axis
     * `y_scaling`: *float*, coefficient of scaling of Y axis, can be calculated by 1 U/1 MPa, in which U is the unit to be used. For example, if the unit of Y axis is `kPa`, then the X scaling should be `0.001`, which means the X value will be scaled up for 1000 times.
     * `x_unit`: *string*, the unit of X axis
-    * `x_scaling`: *float*, coefficnent of scaling of X axis, can be calculated by 1 U/1 a.u., in which U is the unit to be used. For example, if the unit of X axis is `%`, then the X scaling should be `0.01`, which means the X value will be scaled up for 100 times.
+    * `x_scaling`: *float*, coefficient of scaling of X axis, can be calculated by 1 U/1 a.u., in which U is the unit to be used. For example, if the unit of X axis is `%`, then the X scaling should be `0.01`, which means the X value will be scaled up for 100 times.
 * Font: settings for fonts used in the stress-strain plot (CLI mode only)
     * `weight`: *string*, font weight, either `bold` or `regular`
     * `size`: *integer*, font size in `pt`
